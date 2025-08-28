@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dhanush | MCA Portfolio</title>
+  <style>
+    /* Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #f1f1f1;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navigation */
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #00d9ff;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #00d9ff;
+      color: #000;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #00d9ff;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    /* Video Resume */
+    .video-section {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    video {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    /* Skills */
+    .skills, .projects {
+      margin-top: 60px;
+    }
+
+    .skills h3, .projects h3 {
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      border-left: 5px solid #00d9ff;
+      padding-left: 10px;
+    }
+
+    .skill-list, .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-item, .project-item {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .skill-item:hover, .project-item:hover {
+      background-color: #00d9ff;
+      color: #000;
+      transform: translateY(-5px);
+    }
+
+    /* Contact */
+    .contact {
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    .contact h3 {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111;
+      margin-top: 60px;
+      color: #aaa;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        align-items: flex-end;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <h1>Dhanush</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">About</a></li>
+        <li><a href="#video">Resume</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <img src="nani.png" alt="Dhanush">
+      <h2>Hi, I'm Dhanush</h2>
+      <p>I’m currently pursuing MCA at Mother Theresa College. I'm passionate about Web Development, UI/UX design, and building smart, modern applications using new technologies.</p>
+    </section>
+
+    <!-- Video Resume -->
+    <section class="video-section" id="video">
+      <h3>🎥 My Video Resume</h3>
+      <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+  <h3>🧠 Skills</h3>
+  <div class="skill-list">
+    <div class="skill-item">HTML5 / CSS3</div>
+    <div class="skill-item">JavaScript</div>
+    <div class="skill-item">Python / Java</div>
+    <div class="skill-item">SQL</div>
+    <div class="skill-item">Problem Solving</div>
+  </div>
+</section>
+
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <h3>💼 Projects</h3>
+      <div class="project-list">
+        <div class="project-item">
+          <strong>Student Record System</strong><br/>
+          Java + MySQL app to manage student records efficiently.
+        </div>
+        <div class="project-item">
+          <strong>Portfolio Website</strong><br/>
+          A responsive personal site made with HTML, CSS, JS.
+        </div>
+        <div class="project-item">
+          <strong>Task Manager App</strong><br/>
+          React + Firebase app to manage tasks with login auth.
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <h3>📞 Contact</h3>
+      <p>Mobile: +91 8309455207 </p>
+      <p>Email: dhanush07251@gmail.com</p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+      <p>GitHub: <a href="https://Dhanush44444.github.com/yourgithub" target="_blank">github.com/yourgithub</a></p>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Dhanush. All rights reserved.
+  </footer>
+
+</body>
+</html>
